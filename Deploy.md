@@ -1,3 +1,5 @@
+Here you will find how to deploy a new production version of ScanAPI.
+
 Steps:
 1. Release PR
 2. Deploy on GitHub
