@@ -4,7 +4,7 @@
 - [Python 3][python]
 - [Poetry][poetry]
 
-Clone the repository and enter into the project's folder:
+Fork or clone the repository and enter into the project's folder:
 
 ```shell
 $ git clone git@github.com:scanapi/scanapi.git
