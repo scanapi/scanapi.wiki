@@ -10,6 +10,10 @@ To make it easier for users and contributors to see precisely what notable chang
 
 People do. Whether consumers or developers, the end users of software are human beings who care about what's in the software. When the software changes, people want to know why and how.
 
+## Where is ScanAPI changelog?
+
+ScanAPI changelog is available at [CHANGELOG.md](https://github.com/scanapi/scanapi/blob/master/CHANGELOG.md)
+
 ## Guiding Principles
 
 - Changelogs are for humans, not machines.
@@ -22,7 +26,7 @@ People do. Whether consumers or developers, the end users of software are human 
 ## What warrants a changelog entry?
 
 - Security fixes must have a changelog entry with type set to security.
-- Any user-facing change should have a changelog entry. Example: 
+- Any user-facing change should have a changelog entry.
 - Performance improvements should have a changelog entry.
 - Any docs-only changes should not have a changelog entry.
 - A fix for a bug introduced and then fixed in the same release should not have a changelog entry.
@@ -53,6 +57,8 @@ The first example is too focused on implementation details. The user doesn’t c
 The first example focuses on how we fixed something, not on what it fixes. The rewritten version clearly describes the end benefit to the user (fewer 500 errors), and when (searching commits with Elasticsearch).
 
 Use your best judgement and try to put yourself in the mindset of someone reading the compiled changelog. Does this entry add value? Does it offer context about where and why the change was made?
+
+source: http://www.obsis.unb.br/gitlab/help/development/changelog.md
 
 ## How to add a changelog entry
 
