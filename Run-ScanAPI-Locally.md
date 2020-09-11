@@ -1,5 +1,3 @@
-# Run ScanAPI Locally
-
 ## Install
 
 ### Requirements:
