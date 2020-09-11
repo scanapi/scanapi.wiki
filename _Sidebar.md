@@ -1,4 +1,4 @@
-- Newcomers
+- [Newcomers](https://github.com/scanapi/scanapi/wiki/Newcomers)
   - [First Pull Request](https://github.com/scanapi/scanapi/wiki/First-Pull-Request)
   - [Run ScanAPI Locally](https://github.com/scanapi/scanapi/wiki/Run-ScanAPI-Locally)
   - [Changelog](https://github.com/scanapi/scanapi/wiki/Changelog)
