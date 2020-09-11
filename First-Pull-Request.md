@@ -42,9 +42,7 @@ $ git push --set-upstream origin <issue_number>
 
 - Create the number of changes/commits you need and push them.
 
-- Add a CHANGELOG entry
-
-
+- [Add a CHANGELOG entry](https://github.com/scanapi/scanapi/wiki/Add-a-CHANGELOG-entry)
 
 - Bump the release candidate version
 
