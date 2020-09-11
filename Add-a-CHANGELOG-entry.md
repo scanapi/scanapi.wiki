@@ -102,7 +102,7 @@ I need to add a new `Fixed` section and add my entry there:
 - My changelog message here. [#<PR_number>](<pr_link>)
 ```
 
-Note the order of the type sections matter. We have a lint that checks it, so it must be ordered Alphabetically. First Added, second Changed, third `Deprecated` and so on.
+Note the order of the type sections matters. We have a lint that checks it, so it must be ordered Alphabetically. First Added, second Changed, third `Deprecated` and so on.
 
 Now, let's say I have one more entry to add and its type is `Added`. Since we already have a section for it, I will only add an extra line:
 
