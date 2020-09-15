@@ -87,7 +87,7 @@ For example, if the version is "2.0.1-rc.1", you need to change it to  "2.0.1-rc
 
 If there is no `release-candidate` part, you can add it and set as 1. For example: if the version is "2.0.1", you need to change it to "2.0.1-rc.1".
 
-Commit and push you changelog changes.
+Commit and push your changelog and pyproject changes.
 
 ### 12. Create a GitHub PR
 
