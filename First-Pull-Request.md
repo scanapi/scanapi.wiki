@@ -10,9 +10,8 @@ How to submit a pull request:
 - [8. Test your changes](#8-test-your-changes)
 - [9. Commit and push your changes](#9-commit-and-push-your-changes)
 - [10. Add changelog entries](#10-add-changelog-entries)
-- [11. Bump the release candidate version](#11-bump-the-release-candidate-version)
-- [12. Create a GitHub PR](#12-create-a-github-pr)
-- [13. Update you branch if needed.](#13-update-you-branch-if-needed)
+- [11. Create a GitHub PR](#12-create-a-github-pr)
+- [12. Update you branch if needed.](#13-update-you-branch-if-needed)
 
 ### 1. Create a GitHub Account
 
@@ -79,20 +78,10 @@ Create the number of changes/commits you need and push them.
 
 [Add a CHANGELOG entry](https://github.com/scanapi/scanapi/wiki/Changelog)
 
-### 11. Bump the release candidate version
-
-In the [pyproject.toml file](https://github.com/scanapi/scanapi/blob/master/pyproject.toml#L3), increment the `release-candidate` (rc) part of the version. 
-
-For example, if the version is "2.0.1-rc.1", you need to change it to  "2.0.1-rc.2".
-
-If there is no `release-candidate` part, you can add it and set as 1. For example: if the version is "2.0.1", you need to change it to "2.0.1-rc.1".
-
-Commit and push your changelog and pyproject changes.
-
-### 12. Create a GitHub PR
+### 11. Create a GitHub PR
 
 [Create a GitHub PR](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request)
 
-### 13. Update you branch if needed.
+### 12. Update your branch if needed.
 
 Make sure your branch is updated with master
