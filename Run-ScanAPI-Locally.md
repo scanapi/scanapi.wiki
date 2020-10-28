@@ -1,7 +1,7 @@
 ## Install
 
 ### Requirements:
-- [Python 3][python]
+- [Python 3.6.1+][python]
 - [Poetry][poetry]
 
 Fork or clone the repository and enter into the project's folder:
