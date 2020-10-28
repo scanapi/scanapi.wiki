@@ -75,14 +75,13 @@ Run the ScanAPI for the API example you prefer:
 **PokèAPI**
 
 ```shell
-$ poetry run scanapi ../examples/pokeapi/scanapi.yaml -c ../examples/pokeapi/.scanapi.yaml -o ../examples/pokeapi/scanapi-report.html
+$ poetry run scanapi run examples/pokeapi/scanapi.yaml -c examples/pokeapi/scanapi.conf -o examples/pokeapi/scanapi-report.html
 ```
 
 **Demo-API**
 
 ```shell
-$ source ../examples/demo-api/.env
-$ poetry run scanapi ../examples/demo-api/api.yaml -c ../examples/demo-api/.scanapi.yaml -o ../examples/demo-api/scanapi-report.html
+$ poetry run scanapi run examples/demo-api/scanapi.yaml -c examples/demo-api/scanapi.conf -o examples/demo-api/scanapi-report.html
 ```
 
 ## Tests
