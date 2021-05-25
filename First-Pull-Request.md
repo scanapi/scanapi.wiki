@@ -53,11 +53,11 @@ Make your changes!
 
 ### 8. Test your changes
 
-First, please make sure that you have created the necessary tests for every new change you made.
+#### 8.1 Write new tests
 
-For testing, we use [pytest][pytest] and [pytest-it][pytest-it]. If you are not familiar with these tools, please take a quick look at their official docs, it might help you:
-- [pytest][pytest]
-- [pytest-it][pytest-it]
+Make sure you have created the necessary tests for every new change you made. Please, visit the page [Writing Tests](https://github.com/scanapi/scanapi/wiki/Writing-Tests) to find the instructions of how to create tests
+
+#### 8.2 Make sure all tests passed
 
 Second, [run all the tests](https://github.com/scanapi/scanapi/wiki/Run-ScanAPI-Locally#tests) and make sure that they all passed.
 
