@@ -26,7 +26,7 @@ If the test file gets too long, we create a folder and split the tests there. Fo
 
 ### How to create a test
 
-We create a separated class for each method we want to test. We add two `describe` decorators for this test class:
+We create a separate class for each method we want to test. We add two `describe` decorators for this test class:
 - one for the class name that the method belongs to;
 - another for the method name itself.
 
@@ -144,9 +144,11 @@ The output for this would be like:
 
 Sometimes we have files without classes. It is not a problem, we can change the `describe` decorator to point out the file name
 
-Let's say we have the following file, called `my_file.py`, to be tested:
+Let's say we have the following file to be tested:
 
-```
+
+```python
+# `my_file.py`
 def method_1(self):
     pass
 
