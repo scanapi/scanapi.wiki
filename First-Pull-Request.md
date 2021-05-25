@@ -61,7 +61,7 @@ For testing, we use [pytest][pytest] and [pytest-it][pytest-it]. If you are not 
 
 Second, [run all the tests](https://github.com/scanapi/scanapi/wiki/Run-ScanAPI-Locally#tests) and make sure that they all passed.
 
-**PRs will not be merged if there are tests missing or failing.**
+**PRs will not be merged if there is any test missing or failing.**
 
 ### 9. Commit and push your changes
 
