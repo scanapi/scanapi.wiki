@@ -59,7 +59,7 @@ Make sure you have created the necessary tests for every new change you made. Pl
 
 #### 8.2 Make sure all tests passed
 
-Second, [run all the tests](https://github.com/scanapi/scanapi/wiki/Run-ScanAPI-Locally#tests) and make sure that they all passed.
+[Run all the tests](https://github.com/scanapi/scanapi/wiki/Run-ScanAPI-Locally#tests) and make sure that they all passed.
 
 **PRs will not be merged if there is any test missing or failing.**
 
