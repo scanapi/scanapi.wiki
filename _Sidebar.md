@@ -2,5 +2,6 @@
   - [First Pull Request](https://github.com/scanapi/scanapi/wiki/First-Pull-Request)
   - [Run ScanAPI Locally](https://github.com/scanapi/scanapi/wiki/Run-ScanAPI-Locally)
   - [Changelog](https://github.com/scanapi/scanapi/wiki/Changelog)
+  - [Writing Tests](https://github.com/scanapi/scanapi/wiki/Writing-Tests)
 - [Managing Dependencies](https://github.com/scanapi/scanapi/wiki/Managing-Dependencies)
 - [Deploy](https://github.com/scanapi/scanapi/wiki/Deploy)
