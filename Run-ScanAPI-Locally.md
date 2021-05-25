@@ -92,18 +92,6 @@ To run the tests, run:
 $ make test
 ```
 
-For testing, we use [pytest](https://docs.pytest.org/en/stable/). We also use classes to give some
-context to the tests, something inspired in [BDD](https://www.departmentofproduct.com/blog/writing-bdd-test-scenarios/):
-
-```python
-class TestFileName: # example: TestRegistration
-   class TestFunctionName: # example TestRegisterAccount
-      class TestContext: # example TestWhenDataIsIncomplete
-         def test_expect_behavior(self): # example test_should_return_422
-            pass
-```
-
-
 [poetry]: https://python-poetry.org/docs/#installation
 [python]: https://www.python.org/downloads/
 [scanapi-examples]: https://github.com/scanapi/examples
