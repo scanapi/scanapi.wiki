@@ -225,5 +225,10 @@ The output for it would be like:
       - ✓ It: should do another thing
 ```
 
+### Examples
+
+Do you wanna see real examples? Check the folder https://github.com/scanapi/scanapi/tree/master/tests/unit
+
+
 [pytest-it]: https://pypi.org/project/pytest-it/
 [pytest]: https://docs.pytest.org/en/stable/
