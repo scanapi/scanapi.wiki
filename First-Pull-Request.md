@@ -53,8 +53,15 @@ Make your changes!
 
 ### 8. Test your changes
 
-[Test your changes](https://github.com/scanapi/scanapi/wiki/Run-ScanAPI-Locally#tests). Ensure that all tests passed and you have created the necessary ones for the changes you made.
+First, please make sure that you have created the necessary tests for every new change you made.
 
+For testing, we use [pytest][pytest] and [pytest-it][pytest-it]. If you are not familiar with these tools, please take a quick look at their official docs, it might help you:
+- [pytest][pytest]
+- [pytest-it][pytest-it]
+
+Second, [run all the tests](https://github.com/scanapi/scanapi/wiki/Run-ScanAPI-Locally#tests) and make sure that they all passed.
+
+**PRs will not be merged if there are tests missing or failing.**
 
 ### 9. Commit and push your changes
 
@@ -85,3 +92,6 @@ Create the number of changes/commits you need and push them.
 ### 12. Update your branch if needed.
 
 Make sure your branch is updated with master
+
+[pytest-it]: https://pypi.org/project/pytest-it/
+[pytest]: https://docs.pytest.org/en/stable/
