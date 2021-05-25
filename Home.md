@@ -1,6 +1,6 @@
-## Welcome to the ScanAPI wiki!
-
 ![](https://github.com/scanapi/design/raw/main/images/github-hero-dark.png)
+
+Welcome to the ScanAPI wiki! 📃
 
 # Content
 
