@@ -49,7 +49,40 @@ $ git checkout -b <issue_number>
 
 ### 7. Make your changes
 
-Make your changes!
+Your changes should be well documented and should reflect updated docstrings if any of the params were changed for a class/attributes or even functions. 
+
+We follow the given pattern below to keep consistency in the docstrings: 
+
+```
+class Example:
+    """Explain the purpose of the class
+
+    Attributes:
+        spec[dict]: Short explanation here
+        parent[type, optional]: Short explanation here 
+
+    """
+
+    def __init__(self, spec, parent=None):
+        self.spec = spec
+        self.parent = parent
+    
+    def foobar(self, field_name):
+        """Purpose if the function
+
+        Args:
+            field_name[str]: Short explanation here
+
+        Returns:
+            value[str]: Short explanation here
+
+        """
+        value = field_name.get('node')
+        return value
+
+```
+
+One last thing to keep in mind while self-documenting code with docstrings that you can ignore docstrings in property decorators and magic methods.
 
 ### 8. Test your changes
 
