@@ -53,7 +53,7 @@ Your changes should be well documented and should reflect updated docstrings if 
 
 We follow the given pattern below to keep consistency in the docstrings: 
 
-```
+```python
 class Example:
     """Explain the purpose of the class
 
