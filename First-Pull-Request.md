@@ -15,19 +15,19 @@ How to submit a pull request:
 
 ### 1. Create a GitHub Account
 
-Make sure you have a [GitHub account](https://github.com/join)
+Make sure you have a [GitHub account][github-join]
 
 ### 2. Install Git
 
-Make sure you have [Git installed](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+Make sure you have [Git installed][install-git]
 
 ### 3. Fork the Project
 
-[Fork the ScanAPI repository](https://guides.github.com/activities/forking/)
+[Fork the ScanAPI repository][github-forking]
 
 ### 4. Clone your Fork
 
-[Clone](https://docs.github.com/en/enterprise/2.13/user/articles/cloning-a-repository) your fork locally
+[Clone][github-cloning] your fork locally
 
 ### 5. Create a New Branch
 
@@ -45,7 +45,7 @@ $ git checkout -b <issue_number>
 
 ### 6. Run ScanAPI locally
 
-[Run ScanAPI locally](https://github.com/scanapi/scanapi/wiki/Run-ScanAPI-Locally)
+[Run ScanAPI locally][scanapi-how-to-run]
 
 ### 7. Make your changes
 
@@ -90,11 +90,11 @@ One last thing to keep in mind while self-documenting code with docstrings that 
 
 #### 8.1 Write new tests
 
-Make sure you have created the necessary tests for every new change you made. Please, visit the page [Writing Tests](https://github.com/scanapi/scanapi/wiki/Writing-Tests) to find the instructions of how to create tests
+Make sure you have created the necessary tests for every new change you made. Please, visit the page [Writing Tests][scanapi-writing-tests] to find the instructions of how to create tests
 
 #### 8.2 Make sure all tests passed
 
-[Run all the tests](https://github.com/scanapi/scanapi/wiki/Run-ScanAPI-Locally#tests) and make sure that they all passed.
+[Run all the tests][scanapi-how-to-run-tests] and make sure that they all passed.
 
 **PRs will not be merged if there is any test missing or failing.**
 
@@ -118,16 +118,25 @@ Create the number of changes/commits you need and push them.
 
 ### 10. Add changelog entries
 
-[Add a CHANGELOG entry](https://github.com/scanapi/scanapi/wiki/Changelog)
+[Add a CHANGELOG entry][scanapi-how-to-changelog]
 
 ### 11. Create a GitHub PR
 
-[Create a GitHub PR](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request)
+[Create a GitHub PR][github-creating-a-pr].
 
 ### 12. Update your branch if needed.
 
 Make sure your branch is updated with master
 
 [docstring-definition]: https://www.python.org/dev/peps/pep-0257/#what-is-a-docstring
+[github-cloning]: https://docs.github.com/en/enterprise/2.13/user/articles/cloning-a-repository
+[github-creating-a-pr]: https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request
+[github-forking]: https://guides.github.com/activities/forking/
+[github-join]: https://github.com/join
+[install-git]: https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
 [pytest-it]: https://pypi.org/project/pytest-it/
 [pytest]: https://docs.pytest.org/en/stable/
+[scanapi-how-to-changelog]: https://github.com/scanapi/scanapi/wiki/Changelog
+[scanapi-how-to-run-tests]: https://github.com/scanapi/scanapi/wiki/Run-ScanAPI-Locally#tests
+[scanapi-how-to-run]: https://github.com/scanapi/scanapi/wiki/Run-ScanAPI-Locally
+[scanapi-writing-tests]: https://github.com/scanapi/scanapi/wiki/Writing-Tests
