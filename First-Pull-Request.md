@@ -49,7 +49,9 @@ $ git checkout -b <issue_number>
 
 ### 7. Make your changes
 
-Your changes should be well documented and should reflect updated docstrings if any of the params were changed for a class/attributes or even functions. 
+Now is the step where you can implement your changes in the code. 
+
+It is important to notice that we document our code using [docstrings][docstring-definition]. Modules, classes, functions, and methods should be documented. Your changes should also be well documented and should reflect updated docstrings if any of the params were changed for a class/attributes or even functions. 
 
 We follow the given pattern below to keep consistency in the docstrings: 
 
@@ -126,5 +128,6 @@ Create the number of changes/commits you need and push them.
 
 Make sure your branch is updated with master
 
+[docstring-definition]: https://www.python.org/dev/peps/pep-0257/#what-is-a-docstring
 [pytest-it]: https://pypi.org/project/pytest-it/
 [pytest]: https://docs.pytest.org/en/stable/
