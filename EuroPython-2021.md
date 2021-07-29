@@ -10,7 +10,7 @@ First, you need to register at EuroPython Sprint Sessions:
 
 https://ep2021.europython.eu/registration/buy-tickets/#sprint
 
-Sprints are free of charge but registration is required:
+Sprints are free of charge but registration is required
 
 ## Access EuroPython 2021 Conference System
 
