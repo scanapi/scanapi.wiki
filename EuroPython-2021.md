@@ -1,19 +1,56 @@
-<!--- TODO: Add a welcome message-->
-<!--- TODO: write more in the answers, not only answering with a link -->
+Welcome to the EuroPython 2021 ScanAPI sprint! First of all, thank you very much for the interest.
+
+The sprint will be run on the conference weekend: Saturday & Sunday Jul 31 & Aug 1 online. You can find everything you need to know about how the sprints at EuroPython are organized here: https://ep2021.europython.eu/events/sprints/
+
+So let's see how you can participate!
+
+## Registration
+
+First, you need to register at EuroPython Sprint Sessions:
+
+https://ep2021.europython.eu/registration/buy-tickets/#sprint
+
+Sprints are free of charge but registration is required:
+
+## Access EuroPython 2021 Conference System
+
+Follow the instructions to access the conference system:
+
+https://ep2021.europython.eu/setup/conference-system/
+
+## Access ScanAPI Sprint room
+
+Inside the Conference System, in the `Rooms` category of the left side bar, look for our Sprint Room.  There, you will be able to chat with us live during the session.
 
 ## Find an issue to tackle
 
-Check the issues that are in the `To Do` column and have no one assigned.
+Ok, it is time to find an issue to tackle! We separated a dashboard containing all good issues to be tackled during sprint sessions:
+
 Dashboard: https://github.com/orgs/scanapi/projects/9?add_cards_query=is%3Aopen
+
+All issues that are in the `To Do` column and have no one assigned are possible issues for you. Find one that you feel comfortable with.
 
 ## Issue assignment
 
-Ask in the issue comment to assign it for you.
+Once you have picker one to tackle, go to the issue's page and send a comment saying that you are interested on working on it. This way, we can assign the issue to you.
 
 ## Run ScanAPI locally
+
+Ok, it is time to start working. First things first, let's run ScanAPI locally, so you can have the development environment working:
 
 https://github.com/scanapi/scanapi/wiki/Run-ScanAPI-Locally
 
 ## Submit your changes for review
 
+Once you have made your changes, it is time to open your pull request:
+
 https://github.com/scanapi/scanapi/wiki/First-Pull-Request
+
+## Wait for the reviews
+
+Ok, you are all set! You just need to wait for the reviews. Usually there are some back and forth in this phase. Don't worry, it is part of the process! We will interact with you till we have a result that is ready for production.
+
+## All green
+
+What happens when my PR was accepted and every checks are passing? We will merge the PR as soon as possible. So you don't need to do anything else. Congratulations, now you are an official ScanAPI contributor!
+
