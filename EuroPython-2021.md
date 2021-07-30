@@ -58,3 +58,12 @@ Ok, you are all set! You just need to wait for the reviews. Usually there are so
 
 What happens when my PR was accepted and every checks are passing? We will merge the PR as soon as possible. So you don't need to do anything else. Congratulations, now you are an official ScanAPI contributor!
 
+## Useful Links
+
+Website: https://scanapi.dev
+Official documentation: https://scanapi.dev/docs.html
+Official tutorial: https://scanapi.dev/tutorials/step01.html
+Discord Server: https://discord.scanapi.dev
+Twitter: http://twitter.com/scanapi_
+EuroPython 2021 Sprints: https://ep2021.europython.eu/events/sprints/
+EuroPython 2021 Registration: https://ep2021.europython.eu/registration/buy-tickets/#sprint. 
