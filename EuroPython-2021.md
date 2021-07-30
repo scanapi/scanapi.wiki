@@ -4,6 +4,17 @@ The sprint will be run on the conference weekend: Saturday & Sunday Jul 31 & Aug
 
 So let's see how you can participate!
 
+- [Registration](#registration)
+- [Access EuroPython 2021 Conference System](#access-europython-2021-conference-system)
+- [Access ScanAPI Sprint room](#access-scanapi-sprint-room)
+- [Find an issue to tackle](#find-an-issue-to-tackle)
+- [Issue assignment](#issue-assignment)
+- [Run ScanAPI locally](#run-scanapi-locally)
+- [Submit your changes for review](#submit-your-changes-for-review)
+- [Wait for the reviews](#wait-for-the-reviews)
+- [All green](#all-green)
+- [Useful Links](#useful-links)
+
 ## Registration
 
 First, you need to register at EuroPython Sprint Sessions: 
@@ -60,10 +71,10 @@ What happens when my PR was accepted and every checks are passing? We will merge
 
 ## Useful Links
 
-Website: https://scanapi.dev
-Official documentation: https://scanapi.dev/docs.html
-Official tutorial: https://scanapi.dev/tutorials/step01.html
-Discord Server: https://discord.scanapi.dev
-Twitter: http://twitter.com/scanapi_
-EuroPython 2021 Sprints: https://ep2021.europython.eu/events/sprints/
-EuroPython 2021 Registration: https://ep2021.europython.eu/registration/buy-tickets/#sprint. 
+- Website: https://scanapi.dev
+- Official documentation: https://scanapi.dev/docs.html
+- Official tutorial: https://scanapi.dev/tutorials/step01.html
+- Discord Server: https://discord.scanapi.dev
+- Twitter: http://twitter.com/scanapi_
+- EuroPython 2021 Sprints: https://ep2021.europython.eu/events/sprints/
+- EuroPython 2021 Registration: https://ep2021.europython.eu/registration/buy-tickets/#sprint. 
