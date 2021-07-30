@@ -4,6 +4,7 @@ The sprint will be run on the conference weekend: Saturday & Sunday Jul 31 & Aug
 
 So let's see how you can participate!
 
+- [When is it going to happen?](#when-is-it-going-to-happen-)
 - [Registration](#registration)
 - [Access EuroPython 2021 Conference System](#access-europython-2021-conference-system)
 - [Access ScanAPI Sprint room](#access-scanapi-sprint-room)
