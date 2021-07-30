@@ -6,11 +6,11 @@ So let's see how you can participate!
 
 ## Registration
 
-First, you need to register at EuroPython Sprint Sessions:
+First, you need to register at EuroPython Sprint Sessions: 
 
-https://ep2021.europython.eu/registration/buy-tickets/#sprint
+https://ep2021.europython.eu/registration/buy-tickets/#sprint. 
 
-Sprints are free of charge but registration is required
+**Sprints are free of charge but registration is required**
 
 ## Access EuroPython 2021 Conference System
 
@@ -24,7 +24,7 @@ Inside the Conference System, in the `Rooms` category of the left side bar, look
 
 ## Find an issue to tackle
 
-Ok, it is time to find an issue to tackle! We separated a dashboard containing all good issues to be tackled during sprint sessions:
+Ok, it is time to find an issue to tackle! We prepared a dashboard containing all good issues to be tackled during sprint sessions:
 
 Dashboard: https://github.com/orgs/scanapi/projects/9?add_cards_query=is%3Aopen
 
@@ -32,7 +32,7 @@ All issues that are in the `To Do` column and have no one assigned are possible 
 
 ## Issue assignment
 
-Once you have picker one to tackle, go to the issue's page and send a comment saying that you are interested on working on it. This way, we can assign the issue to you.
+Once you have picked one to tackle, go to the issue's page and send a comment saying that you are interested on working on it. This way, we can assign the issue to you.
 
 ## Run ScanAPI locally
 
