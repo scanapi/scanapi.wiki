@@ -30,9 +30,11 @@ Dashboard: https://github.com/orgs/scanapi/projects/9?add_cards_query=is%3Aopen
 
 All issues that are in the `To Do` column and have no one assigned are possible issues for you. Find one that you feel comfortable with.
 
+If you have any questions about any issue, feel free to ask there, we will be more than happy to answer them!
+
 ## Issue assignment
 
-Once you have picked one to tackle, go to the issue's page and send a comment saying that you are interested on working on it. This way, we can assign the issue to you.
+Once you have picked one to tackle, go to the issue's page and send a comment saying that you are interested in working on it. This way, we can assign the issue to you.
 
 ## Run ScanAPI locally
 
