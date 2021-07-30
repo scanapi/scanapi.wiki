@@ -17,7 +17,7 @@ So let's see how you can participate!
 
 ## When is it going to happen?
 
-Ago 1 (Sunday): from 10 AM to 5 PM (CEST)
+Ago 1 (Sunday): from 9 AM to 4 PM (CEST)
 
 ## Registration
 
