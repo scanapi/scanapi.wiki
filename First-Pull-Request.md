@@ -106,7 +106,7 @@ Commit the changes:
 $ git commit -a -m "<commit_message>"
 ```
 
-We try to follow these rules to write great commit messages: https://chris.beams.io/posts/git-commit/
+We encourage you to follow these rules to write great commit messages: https://www.conventionalcommits.org/en/v1.0.0/
 
 Push your commit to GitHub
 
