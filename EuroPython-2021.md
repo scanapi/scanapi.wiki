@@ -15,6 +15,10 @@ So let's see how you can participate!
 - [All green](#all-green)
 - [Useful Links](#useful-links)
 
+## When is it going to happen?
+
+Ago 1 (Sunday): from 10 AM to 5 PM (CEST)
+
 ## Registration
 
 First, you need to register at EuroPython Sprint Sessions: 
