@@ -20,7 +20,9 @@ https://ep2021.europython.eu/setup/conference-system/
 
 ## Access ScanAPI Sprint room
 
-Inside the Conference System, in the `Rooms` category of the left side bar, look for our Sprint Room.  There, you will be able to chat with us live during the session.
+Inside the Conference System, in the `Rooms` category of the left side bar, look for our Sprint Room `Sprint:​ 02 ScanAPI`.  There, you will be able to chat with us live during the session.
+
+![image](https://user-images.githubusercontent.com/2728804/127670200-a73d3cd8-7c1a-4d7d-9584-95440a550845.png)
 
 ## Find an issue to tackle
 
