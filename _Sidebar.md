@@ -3,6 +3,7 @@
   - [Run ScanAPI Locally](https://github.com/scanapi/scanapi/wiki/Run-ScanAPI-Locally)
   - [Changelog](https://github.com/scanapi/scanapi/wiki/Changelog)
   - [Writing Tests](https://github.com/scanapi/scanapi/wiki/Writing-Tests)
+  - [Squashing Commits](https://github.com/scanapi/scanapi/wiki/Squashing-Commits)
 - [Managing Dependencies](https://github.com/scanapi/scanapi/wiki/Managing-Dependencies)
 - [Deploy](https://github.com/scanapi/scanapi/wiki/Deploy)
 - [Sprints](https://github.com/scanapi/scanapi/wiki/Sprints)
