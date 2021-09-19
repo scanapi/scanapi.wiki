@@ -12,4 +12,3 @@ Welcome to the ScanAPI wiki! 📃 This wiki contains contributing guides and how
 - [Managing Dependencies](https://github.com/scanapi/scanapi/wiki/Managing-Dependencies)
 - [Deploy](https://github.com/scanapi/scanapi/wiki/Deploy)
 - [Sprints](https://github.com/scanapi/scanapi/wiki/Sprints)
-  - [EuroPython 2021](https://github.com/scanapi/scanapi/wiki/EuroPython-2021)
