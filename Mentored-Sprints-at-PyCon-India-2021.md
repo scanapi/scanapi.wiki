@@ -1,6 +1,6 @@
 Welcome to the Mentored Sprints at PyCon India 2021. We are thrilled to have you. 
 
-The sprint will be run on: Monday, September 20, 2021. You can find everything you need to know about how the Mentored Sprints [here](https://www.mentored-sprints.dev/events/pyconindia-2021-09-20/).
+The sprint will be run on: Monday, September 20, 2021 from 16:00 IST to 20:00 IST. You can find everything you need to know about how the Mentored Sprints [here](https://www.mentored-sprints.dev/events/pyconindia-2021-09-20/).
 
 
 So let's see how you can participate!
@@ -18,11 +18,16 @@ So let's see how you can participate!
 
 ## Access Mentored Sprints at PyCon India 2021 System
 
-TBD
+Sprints are conducted over [hopin](https://hopin.com/). If you had registered for the sprints, you would have got an email to join the platform. 
+
+The async communication channel is [Zulip](https://zulip.com/). `2021/devsprints` stream has a [topic](https://pyconindia.zulipchat.com/#narrow/stream/298853-2021.2Fdevsprints/topic/ScanAPI) for ScanAPI.
+
+Zulip streams are great for async conversation and discussion around the project/bug/feature requests. 
+
 
 ## Access ScanAPI Sprint room
 
-TBD
+In hopin session's you would find a room titled ScanAPI. The room is dedicated to help pair program on a particular issue, any feature request that you might want to talk about, or just API testing in general. 
 
 ## Find an issue to tackle
 
@@ -30,7 +35,10 @@ Ok, it is time to find an issue to tackle! We prepared a dashboard containing al
 
 [Dashboard](https://github.com/orgs/scanapi/projects/9?add_cards_query=is%3Aopen)
 
+
 All issues that are in the `To Do` column and have no one assigned are possible issues for you. Find one that you feel comfortable with.
+
+Issues mentioned on the dashboard are the ones that you can complete during the sprint duration but if you want to pick something a bit more challenging feel free to look into the [issues](https://github.com/scanapi/scanapi/issues) of the repo.
 
 If you have any questions about any issue, feel free to ask there, we will be more than happy to answer them!
 
@@ -52,11 +60,11 @@ Once you have made your changes, it is time to open your pull request:
 
 ## Wait for the reviews
 
-Ok, you are all set! You just need to wait for the reviews. Usually there are some back and forth in this phase. Don't worry, it is part of the process! We will interact with you till we have a result that is ready for production.
+Ok, you are all set! You just need to wait for the reviews. Usually, there is some back and forth in this phase. Don't worry, it is part of the process! We will interact with you till we have a result that is ready for production.
 
 ## All green
 
-What happens when my PR was accepted and every checks are passing? We will merge the PR as soon as possible. So you don't need to do anything else. Congratulations, now you are an official ScanAPI contributor!
+What happens when my PR was accepted and every check is passing? We will merge the PR as soon as possible. So you don't need to do anything else. Congratulations, now you are an official ScanAPI contributor!
 
 ## Useful Links
 
