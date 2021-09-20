@@ -1,6 +1,6 @@
-Welcome to the Mentored Sprints at PyCon India 2021. We are thrilled to have you. 
+Welcome to the [Mentored Sprints at PyCon India 2021](https://www.mentored-sprints.dev/events/pyconindia-2021-09-20/). We are thrilled to have you. 
 
-The sprint will be run on: Monday, September 20, 2021 from 16:00 IST to 20:00 IST. You can find everything you need to know about how the Mentored Sprints [here](https://www.mentored-sprints.dev/events/pyconindia-2021-09-20/).
+The sprint will be run on: Monday, September 20, 2021 from 16:00 IST to 20:00 IST.
 
 
 So let's see how you can participate!
