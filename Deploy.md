@@ -6,8 +6,8 @@ Requirements:
 - Access to [ScanAPI Twitter Account](https://twitter.com/ScanAPI_). Credentials are available at our [1Password](http://scanapi.1password.com/)
 
 Steps:
-1. [Release PR](#1.-Release-PR)
-2. [Deploy on GitHub](2.-Deploy-on-GitHub)
+1. [Release PR](#1.-release-PR)
+2. [Deploy on GitHub](2-deploy-on-github)
 3. [Push Docker Images](3.-Push-Docker-Images)
 
 ## 1. Release PR
