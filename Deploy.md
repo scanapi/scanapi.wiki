@@ -6,10 +6,9 @@ Requirements:
 - Access to [ScanAPI Twitter Account](https://twitter.com/ScanAPI_). Credentials are available at our [1Password](http://scanapi.1password.com/)
 
 Steps:
-1. Release PR
-2. Deploy on GitHub
-3. Push Docker Images
-4. Tweet about the new release
+1. [Release PR](#1.-Release-PR)
+2. [Deploy on GitHub](2.-Deploy-on-GitHub)
+3. [Push Docker Images](3.-Push-Docker-Images)
 
 ## 1. Release PR
 
@@ -74,34 +73,3 @@ docker push camilamaia/scanapi:latest
 ```
 
 This will push the new images to Docker Hub.
-
-## 4. Tweet about the new release
-
-- Access the [ScanAPI Twitter Account](https://twitter.com/ScanAPI_). Credentials are available at our [1Password](http://scanapi.1password.com/). 
-- Tweet about the new release:
-
-```text
-Version <release_number> is live! 🚀 
-
-<changelog entries>
-
-📃 Full changelog at https://github.com/scanapi/scanapi/releases/tag/v<release_number>
-
-#OpenSource #ScanAPI #Release
-```
-
-Some examples:
-
-- https://twitter.com/scanapi_/status/1426198536383836162
-- https://twitter.com/scanapi_/status/1426200704218279938
-- https://twitter.com/scanapi_/status/1418645060728524809
-- https://twitter.com/scanapi_/status/1403345892338511872
-- https://twitter.com/scanapi_/status/1398000542522224640
-
-[creating-releases]: https://help.github.com/en/enterprise/2.13/user/articles/creating-releases
-[poetry]: https://python-poetry.org/docs/#installation
-[python]: https://www.python.org/downloads/
-[scanapi-examples]: https://github.com/scanapi/examples
-[scanapi-on-docker-hub]: https://hub.docker.com/r/camilamaia/scanapi
-[scanapi-on-pypi]: https://pypi.org/project/scanapi/
-[virtualenv]: https://virtualenv.pypa.io/en/latest/
