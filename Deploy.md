@@ -73,3 +73,5 @@ docker push camilamaia/scanapi:latest
 ```
 
 This will push the new images to Docker Hub.
+
+[scanapi-on-docker-hub]: https://hub.docker.com/r/camilamaia/scanapi
