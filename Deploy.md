@@ -74,4 +74,6 @@ docker push camilamaia/scanapi:latest
 
 This will push the new images to Docker Hub.
 
+[creating-releases]: https://docs.github.com/pt/repositories/releasing-projects-on-github/managing-releases-in-a-repository#creating-a-release
 [scanapi-on-docker-hub]: https://hub.docker.com/r/camilamaia/scanapi
+[scanapi-on-pypi]: https://pypi.org/project/scanapi/
