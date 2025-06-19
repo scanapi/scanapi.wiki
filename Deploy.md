@@ -3,7 +3,6 @@ Here you will find how to deploy a new production version of ScanAPI.
 Requirements:
 - Docker
 - Access to [camilamaia/scanapi repo on Docker Hub][scanapi-on-docker-hub]
-- Access to [ScanAPI Twitter Account](https://twitter.com/ScanAPI_). Credentials are available at our [1Password](http://scanapi.1password.com/)
 
 Steps:
 1. Release PR
